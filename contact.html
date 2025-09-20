@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Contact</title>
+        <link rel="icon" type="image/png" href="favicon1logo.png">
+        
+        <style>
+            body {
+                margin: 0;
+                font-family: Arial, sans-serif;
+            }   
+            .background1 {
+                width: 100%;
+                height: 575px;
+                background-image: url('https://tse2.mm.bing.net/th/id/OIP.SknLG7BjDUubz841yctThAHaEc?r=0&w=1042&h=625&rs=1&pid=ImgDetMain&o=7&rm=3');
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+
+                display:flex;
+                flex-direction: column;
+                align-items:center;
+                justify-content: center;
+                color:white;
+                text-align:center;
+           }
+           .menu {
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                padding-right:40px;
+                padding-top:35px;
+                display: flex;
+                justify-content: flex-end;
+                gap: 35px;
+                color: white;
+                font-size: 14px;
+                font-family:Arial,sans-serif;
+                font-weight:bold;
+                /*background-color: rgba(0, 0, 0, 0.3);*/
+                z-index: 2;
+            }
+            .logo {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                position: absolute;
+                color: white;
+                font-family: Arial, sans-serif; 
+                top: 20px; left: 30px;
+            }
+            .error {
+                color: red;
+                font-size: 13px;
+            }
+        </style>
+        <script>
+            function validateForm() {
+                let name = document.getElementById("name").value;
+                let contact = document.getElementById("contact").value;
+                let email = document.getElementById("email").value;
+
+                let nameError = document.getElementById("nameError");
+                let contactError = document.getElementById("contactError")
+                let mailError = document.getElementById("mailError")
+
+                let namepattern = /^[A-Za-z\s]+$/;
+                let phpattern = /^[0-9]{10}$/;
+                let mailpattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+                nameError.innerText = "";
+                contactError.innerText = "";
+                mailError.innerText = "";
+
+                let Valid = true;
+
+                if (name === "") {
+                    nameError.innerText = "Please fill out this field.";
+                    Valid = false;
+                } 
+                else if (!namepattern.test(name)) {
+                    nameError.innerText = "Please enter a valid name using only alphabets.";
+                    Valid = false;
+                }
+
+                if (contact === "") {
+                    contactError.innerText = "Please fill out this field.";
+                    Valid = false;
+                } 
+                else if (!phpattern.test(contact)) {
+                    contactError.innerText = "Please enter a valid phone no using only numbers.";
+                    Valid = false;
+                }
+
+                if (email === "") {
+                    mailError.innerText = "Please fill out this field.";
+                    Valid = false;
+                } 
+                else if (!mailpattern.test(email)) {
+                    mailError.innerText = "Please enter a valid email id.";
+                    Valid = false;
+                }
+                if(Valid)
+                {
+                    alert("Thank you! Your message has been sent successfully.");
+                    return Valid;
+                }
+
+                return Valid;
+        }
+        </script>
+    </head>
+    <body>
+        <div class="background1">
+            <h1 style="font-size: 25px;">Contact</h1>
+            <h1 style="font-size: 45px;margin-top:-10px">How can we help you? Let's talk!</h1>
+        </div>
+
+        <div class="menu">
+            <a href="index.html" style="color:white;text-decoration: none;">Home</a>
+            <a href="about.html" style="color:white;text-decoration:none;">About</a>
+            <a href="contact.html" style="color:white;text-decoration: none;">Contacts</a>
+        </div>
+
+        <div class="logo">
+            <div style="display: flex; flex-direction: column; align-items: center; margin-right: 15px;">
+                <img src="clasticon logo.png"style="width:85px; height:35px; position:absolute; top:4%; left:-20px; alt="clasticon">
+                <span style="font-size: 13px; margin-top: 39px;">CLASTICON | Digital Marketing Simplified</span>
+            </div>
+        </div>
+
+        <div style="display: flex; width: 100%;">
+            <div style="padding: 0px;">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3886.103703481449!2d80.2113650737385!3d13.092613687234003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a52643d3e944e53%3A0xae4bde3daa12db65!2sClasticon%20Solutions%20Pvt%20Ltd!5e0!3m2!1sen!2sin!4v1751864417371!5m2!1sen!2sin" width="400 px" height="620 px" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>  
+            </div >
+
+            <div style="background-color:rgb(237, 235, 235);padding:30px 0px 80px 40px;width:80%;font-family: Arial;display: flex; justify-content: flex-start; align-items: flex-start;">
+                <div style="width: 50%; padding-right: 30px;">
+                    <em style="color:gray;">Get in touch</em>
+                    <h2>Let's Talk</h2>
+                    <hr style="border: 0; height: 0.5px; background: #ccc;">
+                    
+                    <p><strong>Address:</strong><br></p>
+                    <p style="color:rgb(119, 119, 119);">1A Nirupa Palace, P56, 6th Avenue,<br>Anna Nagar, Chennai 600040</p>
+                    <hr style="border: 0; height: 0.5px; background: #ccc;">
+                     
+                    <p><strong>Email:</strong><br></p>
+                    <a href="mailto:info@clasticon.com">info@clasticon.com</a>
+                    <hr style="border: 0; height: 0.5px; background: #ccc;">
+
+                    <p><strong>Phone:</strong><br></p>
+                    <p style="color:rgb(119, 119, 119);">044 26285025</p>
+                    <hr style="border: 0; height: 0.5px; background: #ccc;">
+
+                    <p><strong>Website:</strong><br></p>
+                    <a href="https://www.clasticon.com" target="_blank">www.clasticon.com</a>
+                    <hr style="border: 0; height: 0.5px; background: #ccc;">
+                </div>
+
+                <div style="width: 45%;">
+                    <em style="color:gray;">Get in touch</em>
+                    <h2>Say Hello</h2>
+
+                    <form onsubmit="return validateForm()">
+                        <input type="text" id="name" name="name" style="width:350px;height:32px;" placeholder="Name"><br>
+                        <span id="nameError" class="error"></span><br><br>
+
+                        <input type="text" id="email" name="email" style="width:350px;height:32px;" placeholder="Email"><br>
+                        <span id="mailError" class="error"></span><br><br>                 
+
+                        <input type="text" id="contact" name="ph no" style="width:350px;height:32px;" placeholder="Contact Number"><br>
+                        <span id="contactError" class="error"></span><br><br>
+
+                        <textarea id="feedback" name="feedback" rows="8" cols="46" placeholder="Message"></textarea><br><br>
+                        <input type="submit" value="Send Message" style="background-color:#f1f1f1;color:black;font-weight:bold;border:2px solid black;padding:12px 24px;font-size:14px;cursor:pointer;">
+
+                    </form>
+                </div>
+
+            </div>        
+        </div>
+
+        <div style="background-color:rgb(33, 32, 32);text-align:center; color:white; text-align:center; padding:10px 20px;">
+            <p>2025,Clasticon Solutions Private Limited</p>
+        </div>
+    </body>
+</html>
